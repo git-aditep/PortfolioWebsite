@@ -1,0 +1,120 @@
+:root {
+   --primary-color:white;   /* Primary Buttons , Topics , ส่วนที่ต้องการเน้นให้โดดเด่น , Header , 
+                                 Primary Links , Primary Heading , Bannner or Card */
+   --secondary-color:white;   /* Button , Navigation Bar , Secondary Headings , Links , 
+                                 Statusbars, Background of Card or Box, Icon or picture */
+   --background-color:black;
+   --text-color:white;
+   --transparent-color:transparent;
+   --onhover-color-white:white;
+   --onhover-color-black:black;
+}
+
+.page {
+    color:var(--text-color);
+}
+.navBackground {
+	color:var(--text-color);
+}
+nav li a {
+	color:var(--text-color);
+}
+.leftBox {
+	background-color:var(--background-color);
+}
+.one .rightBox {
+	background-color:var(--background-color);
+}
+.information h2 {
+	color:var(--primary-color);
+}
+.personImage {
+	background-color:var(--background-color);
+}
+.btnReadmore {
+	background-color:var(--transparent-color);
+	color:var(--secondary-color);
+}
+.btnReadmore:hover {
+  background-color:var(--onhover-color-white);
+}
+.btnOurFbPage {
+	background-color:var(--secondary-color);
+}
+.btnOurFbPage:hover {
+	background-color:var(--transparent-color);
+	color:var(--onhover-color-white);
+}
+.two .rightBox {
+	background-color:var(--background-color);
+}
+.aboutUs {
+	background-color:var(--background-color);
+}
+.aboutUs h2 {
+	color:var(--primary-color);
+}
+.rightImage {
+	background-color:var(--background-color);
+}
+.three .rightBox {
+	background-color:var(--background-color);
+}
+.gridOne h2 {
+	color:var(--primary-color);
+}
+.gridFour h2 {
+	color:var(--primary-color);
+}
+.btnTopContinueReading {
+	background-color:var(--transparent-color);
+	color:var(--secondary-color);
+}
+.btnTopContinueReading:hover {
+	background-color:var(--onhover-color-white);
+	color:var(--onhover-color-black);
+}
+.btnBottomContinueReading {
+	background-color:var(--transparent-color);
+	color:var(--secondary-color);
+}
+.btnBottomContinueReading:hover {
+	background-color:var(--onhover-color-white);
+	color:var(--onhover-color-black);
+}
+.four .rightBox {
+	background-color:var(--background-color);
+}
+.box .content:hover {
+	background-color:var(--onhover-color-black);
+}
+.imageSlide {
+	background-color:var(--secondary-color);
+}
+.five .rightBox {
+	background-color:var(--background-color);
+}
+.page .five .rightBox {
+	background-color:var(--background-color);
+}
+.one .leftBox {
+	background-color:var(--background-color);
+}
+.two .leftBox {
+	background-color:var(--background-color);
+}
+.three .leftBox {
+	background-color:var(--background-color);
+}
+.four .leftBox {
+	background-color:var(--background-color);
+}
+.imageSlide {
+	background-color:var(--secondary-color);
+}
+.five .leftBox {
+	background-color:var(--background-color);
+}
+.contactInformation h2 {
+	color:var(--primary-color);
+}

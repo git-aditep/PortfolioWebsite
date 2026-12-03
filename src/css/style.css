@@ -1,0 +1,1923 @@
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "Montserrat", sans-serif;
+	background-image: url("../../public/assets/images/background-image/brandi-redd-aJTiW00qqtI-unsplash.svg");
+}
+
+/* container */
+
+.container {
+	position: relative;
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+}
+
+/* pages */
+
+.pages {
+	display: flex;
+	width: 500%; /* 100% for 1 page */
+}
+
+.page {
+	width: 100%;
+	height: 615px;
+	display: flex;
+	align-items: center; /* Center of Screen */
+	gap: 100px;
+	transition: all 0.7s;
+}
+
+/* NavigationBar */
+
+.navBackground {
+	position: fixed;
+	top: 90px;
+	left: 30px;
+	height: 70%;
+}
+
+nav ul li {
+	list-style: none;
+}
+
+nav li {
+	padding: 30px;
+	margin: 5px;
+}
+
+nav li a {
+	padding: 20px;
+	text-decoration:none;
+}
+
+/* leftBox , rightBox ( Page 1-5 )*/
+
+.leftBox {
+	flex:3;
+	width: 300px;
+	height: 80%;
+}
+.rightBox {
+	width: 950px;
+	flex:7;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 80%;
+}
+
+/* footer */
+footer{
+	left: 50%;
+    width: 70%;
+    max-width: 50%;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    display: inline-block;
+	color:white;
+}
+
+
+/* page one */
+
+.one .rightBox {
+	flex:7;
+	overflow-y: scroll;
+	overflow-x: hidden;
+	scrollbar-width: thin;
+}
+
+.personImage {
+	margin: 40px;
+	float: left;
+}
+
+.imgPerson {
+	border-radius: 20px;
+}
+
+.information {
+	float: right;
+	width: 320px;
+}
+
+.information h2 u {
+	text-underline-offset: 8px;
+}
+
+.btnReadmore {
+	width: 145px;
+	height: 40px;
+	border-color: white;
+	margin: 4px;
+	float: left;
+	border-style: double;
+}
+
+.btnReadmore:hover {
+	width: 145px;
+	height: 40px;
+	border-color: white;
+	margin: 4px;
+	float: left;
+	color: black;
+	border-style: double;
+}
+
+.btnOurFbPage {
+	width: 145px;
+	height: 40px;
+	border-color: white;
+	margin: 4px;
+	color: black;
+	border-style: double;
+}
+
+.btnOurFbPage:hover {
+	width: 145px;
+	height: 40px;
+	border-color: white;
+	margin: 4px;
+	border-style: double;
+}
+
+/* page two */
+
+.two .rightBox {
+	display: flex;
+	overflow-y: scroll;
+	overflow-x: hidden;
+	scrollbar-width: thin;
+}
+
+.aboutUs {
+	flex: 1;
+	margin: 40px;
+}
+
+.aboutUs h2 u {
+	text-underline-offset: 8px;
+}
+
+.aboutUs p {
+	font-size: 14px;
+}
+
+.rightImage {
+	flex: 1;
+}
+
+#imgRightImage {
+	width: 100%;
+	height: 100%;
+}
+
+
+.fade-in {
+  opacity: 0;
+  transition: opacity 5s ease-in-out; /* Adjust duration and timing function */
+}
+
+.fade-in.visible {
+	opacity: 1;
+	animation-name: fadeInOpacity;
+	animation-iteration-count: 1;
+	animation-timing-function: ease-in;
+	animation-duration: 5s;
+}
+
+@keyframes fadeInOpacity {
+	0% {
+		opacity: 0;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+
+/* Page three */
+
+.three .rightBox {
+	overflow-y: scroll;
+	overflow-x: hidden;
+	scrollbar-width: thin;
+}
+
+.wrapper {
+	display: grid;
+	grid-template-columns: repeat(2);
+	grid-auto-rows: auto;
+	height: 100%;
+}
+.gridOne {
+	grid-column: 1;
+	grid-row: 1;
+	font-size: 14px;
+	text-align: center;
+	margin-top: 10px;
+}
+.gridTwo {
+	grid-column: 2;
+	grid-row: 1;
+	margin-top: 20px;
+}
+.gridThree {
+	grid-column: 1;
+	grid-row: 2;
+}
+.gridFour {
+	grid-column: 2;
+	grid-row: 2;
+	font-size: 14px;
+	text-align: center;
+	margin-top: 20px;
+}
+
+.gridOne h2 u {
+	text-underline-offset: 8px;
+}
+
+.gridFour h2 u {
+	text-underline-offset: 8px;
+}
+
+#btnTopContinueReading {
+	width: 145px;
+	height: 40px;
+	border-color: white;
+	margin: 4px;
+	float: left;
+	border-style: double;
+}
+
+#btnTopContinueReading:hover {
+	width: 145px;
+	height: 40px;
+	border-color: white;
+	margin: 4px;
+	float: left;
+	border-style: double;
+}
+
+#btnBottomContinueReading {
+	width: 145px;
+	height: 40px;
+	border-color: white;
+	margin: 4px;
+	float: left;
+	border-style: double;
+}
+
+#btnBottomContinueReading:hover {
+	width: 145px;
+	height: 40px;
+	border-color: white;
+	margin: 4px;
+	float: left;
+	border-style: double;
+}
+
+#entires_modal{
+	display:none;
+}
+
+@keyframes fadeInOpacity {
+	0% {
+		opacity: 0;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+
+/* page four */
+
+.four .rightBox {
+	overflow-y: scroll;
+	overflow-x: hidden;
+	scrollbar-width: thin;
+}
+
+.workContainer {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+	height: 91%;
+	align-items: center;
+	justify-content: space-around;
+	justify-items: center;
+	border: 20px solid black;
+}
+
+
+
+/* imageSlide */
+
+.imageSlide {
+	display: none;
+	position: absolute;
+	top: 100px;
+	left: 550px;
+	width: 400px;
+	height: 400px;
+	margin: auto;
+	padding: 5px;
+	z-index:1;
+}
+
+.image {
+	width: 400px;
+	height: 400px;
+	animation: slide 0.5s linear;
+}
+
+@keyframes slide {
+	0% {
+		opacity: 0;
+	}
+	
+	100% {
+		opacity: 1;
+	}
+}
+
+.leftArrow {
+	all: unset;
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: 0;
+	padding: 10px;
+	color: #05d9e8;
+	font-size: 25px;
+	cursor: pointer;
+}
+
+.rightArrow {
+	all: unset;
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	right: 0;
+	padding: 10px;
+	color: #05d9e8;
+	font-size: 25px;
+	cursor: pointer;
+}
+
+.closeImageSldie {
+	all: unset;
+	position: absolute;
+	top: 412px;
+	left: 381px;
+	color: #05d9e8;
+	font-size: 25px;
+	cursor: pointer;
+}
+
+.workContainer {
+	opacity: 1;
+	animation-name: fadeInOpacity;
+	animation-iteration-count: 1;
+	animation-timing-function: ease-in;
+	animation-duration: 5s;
+}
+
+@keyframes fadeInOpacity {
+	0% {
+		opacity: 0;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+
+/* page five */
+
+.five .rightBox .containerMapAndInformation {
+	display:flex;
+}
+
+.mapswrapper {
+	flex:1;
+	background: #fff;
+	position: relative;
+}
+
+.mapswrapper iframe {
+	border: 0;
+	position: relative;
+	z-index: 2;
+}
+.mapswrapper a {
+	color: rgba(0, 0, 0, 0);
+	position: absolute;
+	left: 0;
+	top: 0;
+	z-index: 0;
+}
+
+.page .five .rightBox {
+	justify-content: start;
+	overflow: hidden;
+}
+
+.mapswrapper {
+	margin: 10px;
+}
+
+.contactInformation {
+	flex:1;
+	width: 50%;
+	height: 100%;
+	position: relative;
+	top: 150px;
+}
+
+.contactInformation h2 u {
+	text-underline-offset: 8px;
+}
+
+aside h1{
+	text-align:center;
+}
+
+/* Responsive Design */
+@media (max-width: 1280px) {
+	nav{
+		width:220px;
+	}
+	nav li {
+		float:left;
+		padding:27px;
+		margin:5px;
+	}
+	.page {
+		display:flex;
+	}
+	
+	/* page one */
+	
+	.one .leftBox{
+		flex:2;
+	}
+	.one .rightBox .containerPersonAndInformation{
+		flex:8;
+		display:grid;
+	    gap: 10px;
+		position:relative;
+		place-content: center;
+	}
+	
+	/* page two */
+	
+	.two .leftBox {
+		flex:2;
+		height: 100%;
+	}
+	.two .rightBox {
+		flex:8;
+		justify-content: left;
+		display:block;
+	}
+	.two .aboutUs {
+		width: 450px;
+		margin-bottom: 90px;
+	}
+	.two .rightImage {
+		width: 450px;
+		height: 250px;
+	}
+	.two .rightImage img {
+		width:100%;
+		height:100%;
+		float:left;
+	}
+	
+	.personImage img{
+		width:250px;
+		height:250px;
+		margin-top:100px;
+	}
+	.information{
+		margin-bottom:50px;
+		text-align:center;
+	}
+	
+	/* page three */
+
+	.three .rightBox .wrapper {	
+		flex:9;
+		justify-content: left;
+		display:grid;
+	}
+	.three .rightBox .wrapper .gridOne {
+		all:unset;
+		margin: 10px;
+		width:450px;
+	}
+	.three .rightBox .wrapper .gridTwo{
+		all:unset;
+		margin: 10px;
+	}
+	.three .rightBox .wrapper .gridTwo img {
+		width:420px;
+	}
+	.three .rightBox .wrapper .gridThree{
+		all:unset;
+		margin: 10px;
+	}
+	.three .rightBox .wrapper .gridThree img {
+		width:420px;
+	}
+	.three .rightBox .wrapper .gridFour{
+		all:unset;
+		margin: 10px;
+		width: 420px;
+	}
+	
+	.imageSlide {
+		position: absolute !important;
+        top: 125px !important;
+        left: 485px !important;
+        width: 420px !important;
+        height: 450px !important;
+        margin: 0 auto !important;
+        padding: 5px !important;
+    }
+	.imageSlide img {
+        width: 515px;
+        height: 450px;
+    }
+	.closeImageSldie {
+        all: unset;
+        position: absolute;
+		top: 460px;
+        left: 505px;
+        color: #05d9e8;
+        font-size: 25px;
+        cursor: pointer;
+    }
+	
+	/* page four */
+	
+	.four .leftBox {
+		flex:2;
+		height: 100%;
+	}
+	.four .rightBox .workContainer {
+		flex:8;
+		justify-content: left;
+		display: grid;
+		grid-template-columns: repeat(4,200px);
+		grid-auto-rows: auto;
+		height:100%;	
+	}
+	.workContainer .box img{
+		width: 165px;
+		height: 100%;
+	}
+	.imageSlide{
+		position: absolute;
+		top: 50px;
+		left: 220px;
+		width: 420px;
+		height: 450px;
+		margin:0 auto;
+		padding: 5px;
+	}
+	.imageSlide img{
+		width: 420px;
+		height: 450px;
+	}
+	.closeImageSldie {
+		all: unset;
+		position: absolute;
+		top: 460px;
+		left: 405px;
+		color: #05d9e8;
+		font-size: 25px;
+		cursor: pointer;
+	}
+	
+	/* page five */
+	
+	.five .leftBox {
+		flex:3;
+	}
+	.five .rightBox {
+		flex:7;
+		justify-content: left;
+	}
+	.five .rightBox .containerMapAndInformation{
+		display:grid;
+		height: 100%;
+		grid-template-columns: 1fr;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+	}
+	.mapswrapper {
+		width: 420px;
+	}
+	.mapswrapper iframe {
+		width: 420px;
+	}
+	.contactInformation {
+		position: relative;
+		top: 0px;
+		height:200px;
+		width:420px;
+	}
+}
+
+@media (max-width: 1024px) {
+	.navBackground{
+		width:220px;
+		position: fixed;
+		top: 400px;
+		left: 30px;
+		height: 70%;
+	}
+	nav li {
+		float:left;
+		padding:27px;
+		margin:5px;
+	}
+	.page {
+		display:flex;
+	}
+	
+	/* page one */
+	
+	.one .leftBox{
+		flex:2;
+	}
+	.one .rightBox .containerPersonAndInformation{
+		flex:8;
+		display:grid;
+	    gap: 10px;
+		position:relative;
+		left:-100px;
+	}
+	
+	/* page four */
+	
+	.four .rightBox .workContainer {
+		flex:8;
+		justify-content: left;
+		display: grid;
+		grid-template-columns: repeat(3,200px);
+		grid-auto-rows: auto;
+		height:100%;	
+	}
+	
+	.imageSlide {
+        position: absolute;
+		top: 5%;
+        left: 30%;
+        width: 50%;
+        margin: auto;
+        padding: 5px;
+    }
+	.imageSlide img {
+        width: 515px;
+        height: 450px;
+    }
+	.closeImageSldie {
+        all: unset;
+        position: absolute;
+		top: 460px;
+        left: 505px;
+        color: #05d9e8;
+        font-size: 25px;
+        cursor: pointer;
+    }
+	
+	
+	
+	/* page five */
+	
+	.five .leftBox {
+		flex:3;
+	}
+	.five .rightBox {
+		flex:7;
+		justify-content: left;
+	}
+	.five .rightBox .containerMapAndInformation{
+		display:grid;
+		height: 100%;
+		grid-template-columns: 1fr;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+	}
+	.mapswrapper {
+		width: 400px;
+	}
+	.mapswrapper iframe {
+		width: 400px;
+	}
+	.contactInformation {
+		position: relative;
+		top: 0px;
+		height:200px;
+		width:400px;
+	}
+}
+
+
+@media (width = 912px) {
+	.imageSlide {
+		height: 360px !important;
+        position: absolute !important;
+        top: 30% !important;
+        left: 30% !important;
+        width: 50% !important;
+        margin: auto !important;
+        padding: 5px !important;
+    }
+	.imageSlide img {
+        width: 515px !important;
+        height: 362px !important;
+    }
+	.closeImageSldie {
+        all: unset !important;
+        position: absolute !important;
+        top: 365px !important;
+        left: 445px !important;
+        color: #05d9e8 !important;
+        font-size: 25px !important;
+        cursor: pointer !important;
+    }
+}
+
+
+@media (width = 1024px){
+	.imageSlide {
+        position: absolute !important;
+        top: 10% !important;
+        left: 30% !important;
+        width: 50% !important;
+        margin: auto !important;
+        padding: 5px !important;
+    }
+	.closeImageSldie {
+        all: unset;
+        position: absolute;
+		top: 460px;
+        left: 505px;
+        color: #05d9e8;
+        font-size: 25px;
+        cursor: pointer;
+    }
+}
+
+
+@media (width:1024px) and (height:1366px) {
+	.imageSlide {
+        position: absolute !important;
+        top: 30% !important;
+        left: 30% !important;
+        width: 50% !important;
+        margin: auto !important;
+        padding: 5px !important;
+    }
+	.closeImageSldie {
+        all: unset;
+        position: absolute;
+		top: 460px;
+        left: 505px;
+        color: #05d9e8;
+        font-size: 25px;
+        cursor: pointer;
+    }
+}
+
+
+
+@media (width:430px) and (height:932px) {
+	.closeImageSldie {
+        all: unset;
+        position: absolute;
+		top: 460px;
+        left: 505px;
+        color: #05d9e8;
+        font-size: 25px;
+        cursor: pointer;
+    }
+}
+
+@media (width = 853px) {
+	.imageSlide {
+		height: 360px !important;
+        position: absolute !important;
+        top: 30% !important;
+        left: 30% !important;
+        width: 50% !important;
+        margin: auto !important;
+        padding: 5px !important;
+    }
+	.imageSlide img {
+        width: 515px !important;
+        height: 362px !important;
+    }
+	.closeImageSldie {
+        all: unset !important;
+        position: absolute !important;
+        top: 365px !important;
+        left: 420px !important;
+        color: #05d9e8 !important;
+        font-size: 25px !important;
+        cursor: pointer !important;
+    }
+}
+
+@media (width = 820px) {
+	#entires_modal {
+        position: absolute !important;
+        right: 200px !important;
+        width: 200px !important;
+	}
+    .imageSlide {
+        position: absolute!important;
+        top: 30%!important;
+        left: 30%!important;
+        width: 50%!important;
+        height: 450px!important;
+        margin: auto!important;
+        padding: 5px!important;
+    }
+}
+
+@media (width = 768px) {
+	#entires_modal {
+        position: absolute !important;
+        right: 200px !important;
+        width: 200px !important;
+	}
+	.imageSlide {
+        position: absolute!important;
+        top: 30%!important;
+        left: 30%!important;
+        width: 50%!important;
+        height: 450px!important;
+        margin: auto!important;
+        padding: 5px!important;
+    }
+	.closeImageSldie {
+        all: unset!important;
+        position: absolute!important;
+        top: 460px!important;
+        left: 370px!important;
+        color: #05d9e8!important;
+        font-size: 25px!important;
+        cursor: pointer!important;
+    }
+}
+
+
+@media (max-width: 860px) {
+	
+	.navBackground{
+		width:220px;
+		position: fixed;
+		top: 330px;
+		left: 30px;
+		height: 70%;
+	}
+	
+	/* page one */
+	
+	.one .leftBox{
+		flex:2;
+	}
+	.one .rightBox .containerPersonAndInformation{
+		flex:8;
+		display:grid;
+		gap: 10px;
+		position:relative;
+		left:-200px;
+	}
+	
+	#entires_modal {
+		position:absolute;
+		right: 500px;
+		width: 200px;
+	}
+    
+	
+	/* page three */
+	
+	.three .leftBox {
+		flex:2;
+	}
+	.three .rightBox .wrapper {	
+		flex:8;
+		justify-content: left;
+		display:grid;
+	}
+	.three .rightBox .wrapper .gridOne {
+		all:unset;
+		margin: 10px;
+		width:450px;
+	}
+	.three .rightBox .wrapper .gridTwo{
+		all:unset;
+		margin: 10px;
+	}
+	.three .rightBox .wrapper .gridTwo img {
+		width:450px;
+	}
+	.three .rightBox .wrapper .gridThree{
+		all:unset;
+		margin: 10px;
+	}
+	.three .rightBox .wrapper .gridThree img {
+		width:450px;
+	}
+	.three .rightBox .wrapper .gridFour{
+		all:unset;
+		margin: 10px;
+		width: 450px;
+	}
+	
+	/* page four */
+	
+	.four .rightBox .workContainer {
+		flex:8;
+		justify-content: left;
+		display: grid;
+		grid-template-columns: repeat(2,200px);
+		grid-auto-rows: auto;
+		height:100%;	
+	}
+	
+	/* page five */
+	
+	.five .leftBox {
+		flex:3;
+	}
+	.five .rightBox {
+		flex:7;
+		justify-content: left;
+	}
+	.five .rightBox .containerMapAndInformation{
+		display:grid;
+		height: 100%;
+		grid-template-columns: 1fr;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+	}
+	.mapswrapper {
+		width: 350px;
+	}
+	.mapswrapper iframe {
+		width: 350px;
+	}
+	.contactInformation {
+		position: relative;
+		top: 0px;
+		height:200px;
+		width:350px;
+	}
+}
+
+@media (max-width: 950px) {
+	
+	/* page four */
+	
+	.three .rightBox #entires_modal {
+		position:absolute;
+		right: 550px;
+		width: 200px;
+	}
+	.four .rightBox .workContainer {
+		flex:8;
+		justify-content: left;
+		display: grid;
+		grid-template-columns: repeat(2,200px);
+		grid-auto-rows: auto;
+		height:100%;	
+	}
+	
+	.imageSlide{
+		position: absolute;
+		top: 445px;
+        left: 340px;
+		width: 261px;
+		height: 220px;
+		margin: auto;
+		padding: 5px;
+	}
+    .imageSlide img {
+        width: 515px;
+        height: 220px;
+    }
+	.closeImageSldie {
+		all: unset;
+		position: absolute;
+		top: 230px;
+		left: 250px;
+		color: #05d9e8;
+		font-size: 25px;
+		cursor: pointer;
+	}
+	
+	
+}
+
+@media (max-width: 820px) {	
+	.page {
+		display:flex;
+	}
+	.leftBox {
+		width:50px;
+	}
+	
+	/* page one */
+	
+	.one .rightBox .containerPersonAndInformation {
+		display:gird;
+		justify-content:left;
+		place-items: center;
+		position:relative;
+		left:80px;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+	}
+	.one .leftBox {
+		flex:3;
+	}
+	.one. .rightBox {
+		flex:7;
+	}
+	
+	/* page two */
+	
+	.two .leftBox {
+		flex:3;
+		height: 100%;
+	}
+	.two .rightBox {
+		flex:7;
+		justify-content: left;
+		display:block;
+	}
+	.two .aboutUs {
+		width: 300px;
+		margin-bottom: 90px;
+	}
+	.two .rightImage {
+		width: 300px;
+		height: 250px;
+	}
+	.two .rightImage img {
+		width:100%;
+		height:100%;
+		float:left;
+	}
+	
+	/* page three */
+	
+	.three .leftBox {
+		flex:3;
+	}
+	
+	.three .rightBox .wrapper {	
+		flex:7;
+		justify-content: left;
+		display:grid;
+	}
+	.three .rightBox .wrapper .gridOne {
+		all:unset;
+		margin: 10px;
+		width: 155px;
+	}
+	.three .rightBox .wrapper .gridTwo{
+		all:unset;
+		margin: 10px;
+	}
+	.three .rightBox .wrapper .gridTwo img {
+		width:180px;
+	}
+	.three .rightBox .wrapper .gridThree{
+		all:unset;
+		margin: 10px;
+	}
+	.three .rightBox .wrapper .gridThree img {
+		width:180px;
+	}
+	.three .rightBox .wrapper .gridFour{
+		all:unset;
+		margin: 10px;
+		width: 155px;
+	}
+	
+	/* page four */
+	
+	.four .leftBox {
+		flex:3;
+		height: 100%;
+	}
+	.four .rightBox .workContainer {
+		flex:7;
+		justify-content: left;
+		display: grid;
+		grid-template-columns: repeat(2,200px);
+		grid-auto-rows: auto;
+		height:100%;	
+	}
+	.workContainer .box img{
+		width: 165px;
+		height: 100%;
+	}
+	.imageSlide{
+		position: absolute;
+		top: 50px;
+		left: 220px;
+		width: 420px;
+		height: 450px;
+		margin: auto;
+		padding: 5px;
+	}
+	.imageSlide img{
+		width: 420px;
+		height: 450px;
+	}
+	.closeImageSldie {
+		all: unset;
+		position: absolute;
+		top: 460px;
+		left: 405px;
+		color: #05d9e8;
+		font-size: 25px;
+		cursor: pointer;
+	}
+	
+	/* page five */
+	
+	.five .leftBox {
+		flex:3;
+	}
+	.five .rightBox {
+		flex:7;
+		justify-content: left;
+	}
+	.five .rightBox .containerMapAndInformation{
+		display:grid;
+		height: 100%;
+		grid-template-columns: 1fr;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+	}
+	.mapswrapper {
+		width: 300px;
+	}
+	.mapswrapper iframe {
+		width: 300px;
+	}
+	.contactInformation {
+		position: relative;
+		top: 0px;
+		height:200px;
+		width:300px;
+	}
+}
+
+@media (max-width: 800px) {
+	
+	.navBackground{
+		width:220px;
+		position: fixed;
+		top: 250px;
+		left: 30px;
+		height: 70%;
+	}
+	
+	.page {
+		display:flex;
+	}
+	
+	/* page one */
+	
+	.one .leftBox {
+		flex:3;
+	}
+	.one .rightBox {
+		flex:7;
+	}
+	.one .rightBox .containerPersonAndInformation {
+		position:relative;
+		left:50px;
+	}
+	.rightBox .wrapper{
+		display:block;
+	}
+	
+	/* page two */
+	
+	.two .leftBox {
+		flex:3;
+		height: 100%;
+	}
+	.two .rightBox {
+		flex:7;
+		justify-content: left;
+		display:block;
+	}
+	.two .aboutUs {
+		width: 300px;
+		margin-bottom: 90px;
+	}
+	.two .rightImage {
+		width: 400px;
+		height: 250px;
+	}
+	.two .rightImage img {
+		width:100%;
+		height:100%;
+		float:left;
+	}
+	
+	
+	/* page three */
+	
+	.three .rightBox .wrapper {	
+		flex:9;
+		justify-content: left;
+		display:grid;
+	}
+	.three .rightBox .wrapper .gridOne {
+		all:unset;
+		margin: 10px;
+		width: 155px;
+	}
+	.three .rightBox .wrapper .gridTwo{
+		all:unset;
+		margin: 10px;
+	}
+	.three .rightBox .wrapper .gridTwo img {
+		width:180px;
+	}
+	.three .rightBox .wrapper .gridThree{
+		all:unset;
+		margin: 10px;
+	}
+	.three .rightBox .wrapper .gridThree img {
+		width:180px;
+	}
+	.three .rightBox .wrapper .gridFour{
+		all:unset;
+		margin: 10px;
+		width: 155px;
+	}
+	#btnBottomContinueReading{
+		margin-bottom:50px;
+	}
+
+	
+	/* page four */
+	
+	.four .leftBox {
+		flex:2.5;
+		height: 100%;
+	}
+	.four .rightBox .workContainer {
+		flex:7.5;
+		justify-content: left;
+		display: grid;
+		grid-template-columns: repeat(2,180px);
+		grid-auto-rows: auto;
+		height:100%;	
+	}
+	.workContainer .box img{
+		width: 165px;
+		height: 100%;
+	}
+	.imageSlide{
+		position: absolute;
+		top: 50px;
+		left: 220px;
+		width: 420px;
+		height: 450px;
+		margin: auto;
+		padding: 5px;
+	}
+	.imageSlide img{
+		width: 420px;
+		height: 450px;
+	}
+	.closeImageSldie {
+		all: unset;
+		position: absolute;
+		top: 460px;
+		left: 405px;
+		color: #05d9e8;
+		font-size: 25px;
+		cursor: pointer;
+	}
+	
+	/* page five */
+	
+	.five .leftBox {
+		flex:3;
+	}
+	.five .rightBox {
+		flex:7;
+		justify-content: left;
+	}
+	.five .rightBox .containerMapAndInformation{
+		display:grid;
+		height: 100%;
+		grid-template-columns: 1fr;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+	}
+	.mapswrapper {
+		width: 300px;
+	}
+	.mapswrapper iframe {
+		width: 300px;
+	}
+	.contactInformation {
+		position: relative;
+		top: 0px;
+		height:200px;
+		width:300px;
+	}
+}
+
+@media (max-width: 749px) {
+	nav{
+		width:50px;
+	}
+	.navBackground {
+		left:0px;
+	}
+	.navBackground h1 {
+		margin-left: 0px;
+	}
+	.page {
+		display:flex;
+		gap:10px;
+	}
+	
+	/* page one */
+	
+	.one .leftBox {
+		flex:1;
+	}
+	.one .rightBox .containerPersonAndInformation {
+		flex:9;
+		justify-content: left;
+		place-items: center;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+		display:gird;
+	}
+	.personImage img{
+		width:100px;
+		height:100px;
+		margin-top:100px;
+	}
+	.information{
+		width:150px;
+	}
+	
+	/* page two */
+	
+	.two .leftBox {
+		flex:1;
+		height: 100%;
+	}
+	.two .rightBox {
+		flex:9;
+		justify-content: left;
+		display:block;
+	}
+	.two .aboutUs {
+		width: 160px;
+		margin-bottom: 90px;
+	}
+	.two .rightImage {
+		width: 225px;
+		height: 250px;
+	}
+	.two .rightImage img {
+		width:100%;
+		height:100%;
+		float:left;
+	}
+	
+	/* page three */
+	
+	.three .leftBox {
+		flex:1;
+		height: 100%;
+	}
+	.three .rightBox .wrapper {	
+		flex:9;
+		justify-content: left;
+		display:grid;
+	}
+	.three .rightBox .wrapper .gridOne {
+		all:unset;
+		margin: 10px;
+		width: 155px;
+	}
+	.three .rightBox .wrapper .gridTwo{
+		all:unset;
+		margin: 10px;
+	}
+	.three .rightBox .wrapper .gridTwo img {
+		width:180px;
+	}
+	.three .rightBox .wrapper .gridThree{
+		all:unset;
+		margin: 10px;
+	}
+	.three .rightBox .wrapper .gridThree img {
+		width:180px;
+	}
+	.three .rightBox .wrapper .gridFour{
+		all:unset;
+		margin: 10px;
+		width: 155px;
+	}
+	#btnBottomContinueReading{
+		margin-bottom:50px;
+	}
+	
+	/* page four */
+	
+	.four .leftBox {
+		flex:1;
+		height: 100%;
+	}
+	.imageSlide{
+		position: absolute;
+		top: 130px;
+		left: 60px;
+		width: 261px;
+		height: 220px;
+		margin: auto;
+		padding: 5px;
+	}
+	.imageSlide img{
+		width: 261px;
+		height: 220px;
+	}
+	.closeImageSldie {
+		all: unset;
+		position: absolute;
+		top: 230px;
+		left: 250px;
+		color: #05d9e8;
+		font-size: 25px;
+		cursor: pointer;
+	}
+	
+	/* page five */
+	
+	
+	.five .leftBox {
+		flex:1;
+	}
+	.five .rightBox {
+		flex:9;
+		justify-content: left;
+	}
+	.five .rightBox .containerMapAndInformation{
+		display:grid;
+		height: 100%;
+		grid-template-columns: 1fr;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+	}
+	.mapswrapper {
+		width: 200px;
+	}
+	.mapswrapper iframe {
+		width: 200px;
+	}
+	.contactInformation {
+		position: relative;
+		top: 0px;
+		height:200px;
+		width:200px;
+	}
+	
+	/* Navigation Bar */
+	.link1, .link2, .link3, .link4, .link5{
+		display:none;
+	}	
+	aside h1{
+		margin-left: -65px;
+	}
+}
+
+@media (max-width: 600px) {
+	.navBackground{
+		left:0px;
+	}
+	.link1, .link2, .link3, .link4, .link5{
+		display:none;
+	}
+	.containerPersonAndInformation {
+		position:relative;
+		left:100px;
+	}
+}
+
+@media (width = 540px) {
+	.imageSlide{
+		position: absolute!important;
+		top: 195px!important;
+		left: 165px!important;
+		width: 261px!important;
+		height: 220px!important;
+		margin: auto!important;
+		padding: 5px!important;
+	}
+	.closeImageSldie {
+		all: unset!important;
+		position: absolute!important;
+		top: 230px!important;
+		left: 250px!important;
+		color: #05d9e8!important;
+		font-size: 25px!important;
+		cursor: pointer!important;
+	}
+}
+
+@media (max-width: 550px) {	
+	.navBackground{
+		left:0px;
+		top: 100px;
+		width: 128px;
+	}
+	.navBackground h1 {
+		margin-left: 0px;
+	}
+	.link1, .link2, .link3, .link4, .link5{
+		display:none;
+	}
+	.containerPersonAndInformation {
+		position:relative;
+		left:100px!important;
+	}
+	
+	/* page two */
+	
+	.two .leftBox {
+		flex:2;
+		height: 100%;
+	}
+	.two .rightBox {
+		flex:8;
+		justify-content: left;
+		display:block;
+	}
+	.two .aboutUs {
+		width: 160px;
+		margin-bottom: 90px;
+	}
+	.two .rightImage {
+		width: 225px;
+		height: 250px;
+	}
+	.two .rightImage img {
+		width:100%;
+		height:100%;
+		float:left;
+	}
+	
+	/* page four */
+	
+	.four .leftBox {
+		flex:1;
+		height: 100%;
+	}
+	.four .rightBox .workContainer {
+		flex:9;
+		justify-content: left;
+		display:grid;
+		grid-template-columns: repeat(2,180px);	
+	}
+	.workContainer .box img{
+		width: 165px;
+		height: 100%;
+	}
+	.imageSlide{
+		position: absolute;
+		top: 195px;
+		left: 60px;
+		width: 261px;
+		height: 220px;
+		margin: auto;
+		padding: 5px;
+	}
+	.imageSlide img{
+		width: 261px;
+		height: 220px;
+	}
+	.closeImageSldie {
+		all: unset;
+		position: absolute;
+		top: 230px;
+		left: 250px;
+		color: #05d9e8;
+		font-size: 25px;
+		cursor: pointer;
+	}
+	
+	/* page five */
+	
+	
+	.five .leftBox {
+		flex:2;
+	}
+	.five .rightBox {
+		flex:8;
+		justify-content: left;
+	}
+	.five .rightBox .containerMapAndInformation{
+		display:grid;
+		height: 100%;
+		grid-template-columns: 1fr;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+	}
+	.mapswrapper {
+		width: 300px;
+	}
+	.mapswrapper iframe {
+		width: 300px;
+	}
+	.contactInformation {
+		position: relative;
+		top: 0px;
+		height:200px;
+		width:300px;
+	}
+}
+
+@media (max-width: 450px) {
+	.navBackground{
+		left:0px;
+		top:170px;
+	}
+	.link1, .link2, .link3, .link4, .link5{
+		display:none;
+	}
+	.containerPersonAndInformation {
+		position:relative;
+		left:40px!important;
+	}
+	.page {
+		display:flex;
+	}
+	
+	/* page two */
+	
+	.two .leftBox {
+		flex:1.5;
+	}
+	.two .rightBox {
+		flex:8.5;
+	}
+	
+	.four .rightBox .workContainer {
+		flex:8;
+		justify-content: left;
+		display: grid;
+		grid-template-columns: repeat(1,200px);
+		grid-auto-rows: auto;
+		height:100%;	
+	}
+	.imageSlide {
+		height: 220px !important;
+        position: absolute !important;
+        top: 30% !important;
+        left: 30% !important;
+        width: 50% !important;
+        margin: auto !important;
+        padding: 5px !important;
+    }
+	.closeImageSldie {
+        all: unset!important;
+        position: absolute!important;
+        top: 230px !important;
+        left: 195px !important;
+        color: #05d9e8!important;
+        font-size: 25px!important;
+        cursor: pointer!important;
+    }
+	
+	/* page five */
+	
+	.five .leftBox {
+		flex:1.5;
+	}
+	.five .rightBox {
+		flex:8.5;
+		justify-content: left;
+	}
+	.five .rightBox .containerMapAndInformation{
+		display:grid;
+		height: 100%;
+		grid-template-columns: 1fr;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+	}
+	.mapswrapper {
+		width: 200px;
+	}
+	.mapswrapper iframe {
+		width: 200px;
+	}
+	.contactInformation {
+		position: relative;
+		top: 0px;
+		height:200px;
+		width:200px;
+	}
+	
+}
+@media (max-width: 375px) {
+	.navBackground{
+		left:0px;
+		top: 125px;
+		width: 126px;
+	}
+	.link1, .link2, .link3, .link4, .link5{
+		display:none;
+	}
+	.containerPersonAndInformation {
+		position:relative;
+		left:20px!important;
+	}
+	/* page two */
+	
+	.two .leftBox {
+		flex:1.5;
+		height: 100%;
+	}
+	.two .rightBox {
+		flex:10.5;
+		justify-content: left;
+		display:block;
+	}
+	.two .aboutUs {
+		width: 160px;
+		margin-bottom: 90px;
+	}
+	.two .rightImage {
+		width: 225px;
+		height: 250px;
+	}
+	.two .rightImage img {
+		width:100%;
+		height:100%;
+		float:left;
+	}
+	
+	/* page three */
+	.three .rightBox #entires_modal {
+		position:absolute;
+		right: 535px;
+		width: 160px;
+	}
+	
+	.imageSlide {
+		height: 221px !important;
+        position: absolute!important;
+        top: 30%!important;
+        left: 30%!important;
+        width: 50%!important;
+        margin: auto!important;
+        padding: 5px!important;
+    }
+	.imageSlide img{
+		width: 261px;
+		height: 220px;
+	}
+	.closeImageSldie {
+        all: unset!important;
+        position: absolute!important;
+        top: 230px!important;
+		left: 180px !important;
+        color: #05d9e8!important;
+        font-size: 25px!important;
+        cursor: pointer!important;
+    }
+	
+	/* page five */
+	
+	.five .leftBox {
+		flex:1.5;
+	}
+	.five .rightBox {
+		flex:8.5;
+		justify-content: left;
+	}
+	.five .rightBox .containerMapAndInformation{
+		display:grid;
+		height: 100%;
+		grid-template-columns: 1fr;
+		overflow-y: scroll;
+		overflow-x: hidden;
+		scrollbar-width: thin;
+	}
+	.mapswrapper {
+		width: 150px;
+	}
+	.mapswrapper iframe {
+		width: 150px;
+	}
+	.contactInformation {
+		position: relative;
+		top: 0px;
+		height:250px;
+		width:150px;
+	}
+}
+
+/* responsive design height */
+
+@media (max-height: 1400px) {
+	.container {
+		display: flex;
+		align-items: center;
+		height: 100vh;
+	}
+	.leftBox {
+		height:100%;
+	}
+	.rightBox {
+		height:100%;
+	}
+}
+
+@media (max-height: 1224px) {
+	.container {
+		display: flex;
+		align-items: center;
+		height: 100vh;
+	}
+	.leftBox {
+		height:100%;
+	}
+	.rightBox {
+		height:100%;
+	}
+}
+
+@media (max-height: 932px) {
+	.container {
+		display: flex;
+		align-items: center;
+		height: 100vh;
+	}
+	.leftBox {
+		height:100%;
+	}
+	.rightBox {
+		height:100%;
+	}
+}
+
+@media (max-height: 600px) {
+	.navBackground {
+		top: 80px;
+	}
+	.leftBox {
+		height:100%;
+	}
+	.rightBox {
+		height:100%;
+	}
+}
+
+img,
+picture,
+video {
+	max-width: 100%;
+}
+
+
+

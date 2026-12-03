@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<title>Portfolio</title>
+		<meta charset="UTF-8" />
+		<meta name="description" content="" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<script src="../src/js/main.js"></script>
+		<link rel="icon" href="favicon.png" />
+		<link rel="stylesheet" type="text/css" href="../src/css/style.css" />
+		<link rel="stylesheet" type="text/css" href="../src/css/theme.css" />
+		<!-- our project just needs Font Awesome Solid + Brands -->
+		<link
+		href="assets/fonts/fontawesome-free-6.6.0-web/fontawesome-free-6.6.0-web/css/fontawesome.css"
+		rel="stylesheet"
+		/>
+		<link
+		href="assets/fonts/fontawesome-free-6.6.0-web/fontawesome-free-6.6.0-web/css/brands.css"
+		rel="stylesheet"
+		/>
+		<link
+		href="assets/fonts/fontawesome-free-6.6.0-web/fontawesome-free-6.6.0-web/css/solid.css"
+		rel="stylesheet"
+		/>
+	</head>
+	
+	<body>
+		
+		<main class="container">
+			<article class="pages">
+				<!-- Page 1 -->
+				<section class="page one">
+					<div class="leftBox"></div>
+					<div class="rightBox">
+						<div class="containerPersonAndInformation">
+							<div class="personImage">
+								<img
+								class="imgPerson"
+								src="assets/images/person-image/hannah-wei-aso6SYJZGps-unsplash.svg"
+								alt="peopleImage"
+								width="150"
+								height="150"
+								/>
+							</div>
+							<div class="information">
+								<hgroup>
+									<h2><u>Mingalar par</u></h2>
+								</hgroup>
+								<br />
+								Please take a look at Too CSS to see free template collections for
+								you. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+								vehicula blandit augue, eu maximus odio tempus vitae.<br /><br />
+								<button class="btnReadmore" type="button">ReadMore</button>
+								<button class="btnOurFbPage" type="button">Our FB Page</button>
+							</div>
+						</div>
+					</div>
+				</section>
+				
+				<!-- Page 2 -->
+				<section class="page two">
+					<div class="leftBox"></div>
+					<div class="rightBox">
+						<div class="aboutUs">
+							<hgroup>
+								<h2><u>About Us</u></h2>
+							</hgroup>
+							<br />
+							<p>
+								Please tell your friends about templatemo website. A variety of
+								free CSS templates are available for immediate downloads.<br /><br />
+								Phasellus vitae faucibus orci. Etiam eleifend orci sed faucibus
+								semper. Cras varius dolor et augue fringilla, eu commodo sapien
+								iaculis. Donec eget dictum tellus. Curabitur a interdum diam.
+								Nulla vestibulum porttitor porta.<br /><br />
+								Nulla vitae interdum libero, vel posuere ipsum. Phasellus
+								interdum est et dapibus tempus. Vestibulum malesuada lorem
+								condimentum mauris ornare dapibus. Curabitur tempor ligula et
+								placerat molestie.<br /><br />
+								Aliquam efficitur eu purus in interdum. Etiam tincidunt magna
+								ex, sit amet lobortis felis bibendum id. Lorem ipsum dolor sit
+								amet, consectetur adipiscing elit.
+							</p>
+							
+							<p>
+								<br /><br />
+								<button class="btnReadmore" type="button">ReadMore</button>
+							</p>
+						</div>
+						<div class="rightImage">
+							<img
+							id="imgRightImage"
+							src="assets/images/aboutus-image/about_image.svg"
+							alt="peopleImage"
+							width="150"
+							height="150"
+							/>
+						</div>
+					</div>
+				</section>
+				
+				<!-- Page 3 -->
+				<section class="page three">
+					<div class="leftBox"></div>
+					<div class="rightBox">
+						<div class="wrapper">
+							<div class="gridOne">
+								<hgroup>
+									<h2><u>Quisque commodo quam</u></h2>
+								</hgroup>
+								<p>
+									Vestibulum augue ex, finibus sit amet nisi id, maximus
+									ultrices<br />
+									ipsum. Maecenas rhoncus nibh in mauris lobortis, a maximus
+									diam <br />
+									faucibus. In et eros urna. Suspendisse potenti. Pellentesque
+									<br />
+									commodo, neque nec molestie tempus, purus ante feugiat
+									augue.<br />
+									<button id="btnTopContinueReading" type="button">
+										Continue Reading
+									</button>
+								</p>
+							</div>
+							<div class="gridTwo">
+								<img
+								id="imgTopEntriesImage"
+								src="assets/images/entries-images/first_service.svg"
+								alt="first-service"
+								width="320"
+								height="200"
+								/>
+							</div>
+							<div class="gridThree">
+								<img
+								id="imgBottomEntriesImage"
+								src="assets/images/entries-images/second_service.svg"
+								alt="second-service"
+								width="320"
+								height="200"
+								/>
+							</div>
+							<div class="gridFour">
+								<hgroup>
+									<h2><u>Maecenas eu purus eu sapien</u></h2>
+								</hgroup>
+								<p>
+									Sed vitae felis in lorem mollis mollis eget in leo. Donec
+									commodo,<br />
+									ex nec rutrum venenatis, nisi nisl malesuada magna, sed
+									semper<br />
+									ipsum enim a ipsum. Aenean in ante vel mi molestie
+									bibendum.<br />
+									Quisque sit amet lacus in diam pretium faucibus. Cras vel
+									justo lorem.<br />
+									<button id="btnBottomContinueReading" type="button">
+										Continue Reading
+									</button>
+								</p>
+							</div>
+						</div>
+						
+						<dialog id="entires_modal">
+							<p id="txtEntriesModal">entires_modal</p>
+							<form method="dialog">
+								<button id="btnClose_EntriesModal">OK</button>
+							</form>
+						</dialog>
+						
+					</div>
+				</section>
+				
+				<!-- Page 4 -->
+				<section class="page four">
+					<div class="leftBox"></div>
+					<div class="rightBox">
+						<image-gallery class="workContainer"></image-gallery>
+					</div>
+				</section>
+				
+				<div class="imageSlide">
+					<div class="article-container"></div>
+					<div>
+						<button class="leftArrow" onClick="previousImg()">❮</button>
+						<button class="rightArrow" onClick="nextImg()">❯</button>
+					</div>
+					<button class="closeImageSldie" onClick="closeImageSlide()">
+						<i class="fa-solid fa-xmark"></i>
+					</button>
+				</div>
+				
+				<!-- Page 5 -->
+				<section class="page five">
+					<div class="leftBox"></div>
+					<div class="rightBox">
+						<div class="containerMapAndInformation">
+							<div class="mapswrapper">
+								<iframe
+								width="450"
+								height="450"
+								loading="lazy"
+								allowfullscreen
+								src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=Thailand%20Samutsakhon&zoom=10&maptype=roadmap"
+								></iframe
+								><a href="https://www.fluxpromptgenerator.net"
+								>Prompt Generator</a
+								>
+							</div>
+							<div class="contactInformation">
+								<hgroup>
+									<h2><u>Address</u></h2>
+								</hgroup>
+								<p>City : Samutsakhon</p>
+								<p>Name : Mr.example example</p>
+								<address>
+									You can contact us directly at
+									<a href="mailto:example@gmail.com">example@gmail.com</a>.
+								</address>
+							</div>
+						</div>
+					</div>
+				</section>
+			</article>
+			<!--end page -->
+		</main>
+		<!-- end container -->
+		
+		<aside class="navBackground">
+			<h1>Logo</h1>
+			<nav class="navBar">
+				<ul>
+					<li class="linkNav1" onClick="slidePage('page1')">
+						<i class="fa-solid fa-house"><a class="link1" href="#">Index</a></i>
+					</li>
+					<li class="linkNav2" onClick="slidePage('page2')">
+						<i class="fa-solid fa-address-card"><a class="link2" href="#">About</a></i>
+					</li>
+					<li class="linkNav3" onClick="slidePage('page3')">
+						<i class="fa-solid fa-list"><a class="link3" href="#">Entries</a></i>
+					</li>
+					<li class="linkNav4" onClick="slidePage('page4')">
+						<i class="fa-solid fa-image"><a class="link4" href="#">Work</a></i>
+					</li>
+					<li class="linkNav5" onClick="slidePage('page5')">
+						<i class="fa-solid fa-address-book"><a class="link5" href="#">Contact</a></i>
+					</li>
+				</ul>
+			</nav>
+		</aside>
+		
+		<footer>
+			<p>Copyright © 2020 Company Name . Template: <a href="https://templatemo.com/tm-512-moonlight">Moonlight</a></p>
+		</footer>
+		
+		
+		<script src="../src/js/CustomElement/CustomImageGallery.js"></script>
+		
+		<script
+		src="https://maps.googleapis.com/maps/api/js?key=AIzaSyB41DRUbKWJHPxaFjMAwdrzWzbVKartNGg&libraries=maps,marker&v=beta"
+		defer
+		></script>
+		
+		<script>
+			let imgIndex = 0;
+			const imgPathArr = [
+			"assets&sol;images&sol;work-image&sol;item1.svg",
+			"assets&sol;images&sol;work-image&sol;item2.svg",
+			"assets&sol;images&sol;work-image&sol;item3.svg",
+			"assets&sol;images&sol;work-image&sol;item4.svg",
+			"assets&sol;images&sol;work-image&sol;item5.svg",
+			"assets&sol;images&sol;work-image&sol;item6.svg",
+			"assets&sol;images&sol;work-image&sol;item7.svg",
+			"assets&sol;images&sol;work-image&sol;item8.svg",
+			"assets&sol;images&sol;work-image&sol;item9.svg",
+			"assets&sol;images&sol;work-image&sol;item10.svg",
+			"assets&sol;images&sol;work-image&sol;item11.svg",
+			"assets&sol;images&sol;work-image&sol;item12.svg",
+			];
+			
+			const articleContainer =
+			document.body.querySelector(".article-container");
+			articleContainer.innerHTML = '<img src="'+imgPathArr[imgIndex]+'" class="image" />';
+			
+			function showImageSlide(imgClickNumber) {
+				imgIndex = imgClickNumber;
+				document.body.querySelector(".imageSlide").style.display = "block";
+				
+				const articleContainer =
+				document.body.querySelector(".article-container");
+				articleContainer.innerHTML = '<img src="'+imgPathArr[imgIndex]+'" class="image" />';
+			}
+			
+			function closeImageSlide() {
+				document.body.querySelector(".imageSlide").style.display = "none";
+			}
+			
+			function imageSldie() {
+				const articleContainer =
+				document.body.querySelector(".article-container");
+				articleContainer.innerHTML = '<img src="'+imgPathArr[imgIndex]+'" class="image" />';
+			}
+			
+			function previousImg() {
+				if (imgIndex > 0 && imgIndex < imgPathArr.length) {
+					imgIndex--;
+					} else {
+					imgIndex = imgPathArr.length - 1;
+				}
+				articleContainer.innerHTML = '<img src="'+imgPathArr[imgIndex]+'" class="image" />';
+			}
+			
+			function nextImg() {
+				if (imgIndex >= 0 && imgIndex < imgPathArr.length - 1) {
+					imgIndex++;
+					} else {
+					imgIndex = 0;
+				}
+				articleContainer.innerHTML = '<img src="'+imgPathArr[imgIndex]+'" class="image" />';
+			}
+			openModal();
+		</script>
+	</body>
+</html>
